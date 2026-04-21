@@ -1,17 +1,43 @@
-# first_flutter_app
+# Лабораторная работа №2. Знакомство с Flutter
 
-A new Flutter project.
+ФИО: Федотова В.С.
 
-## Getting Started
+Группа: ИСП-232
 
-This project is a starting point for a Flutter application.
+Дата: 21.04.26
 
-A few resources to get you started if this is your first Flutter project:
+---
 
-- [Learn Flutter](https://docs.flutter.dev/get-started/learn-flutter)
-- [Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Flutter learning resources](https://docs.flutter.dev/reference/learning-resources)
+## Описание
 
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+В данной лабораторной работе мы познакомились с основным инструментом кроссплатформенной разработки - Flutter. Был создан первый Flutter-проект в браузере Edge, изучена структура проекта и базовые концепции фреймворка - виджеты и дерево
+виджетов.
+
+## Стек и версии
+
+- Flutter: 3.41.1
+
+- Dart: 3.11.0
+
+- Платформа: Web (Edge)
+
+- IDE: VS Code
+
+## Скриншот приложения
+
+![Работающее приложение](img/step9_Fedotova.png)
+
+## Как запустить
+
+1. Клонировать репозиторий [Github](https://github.com/vfedotova418-png/Flutter_Lab2.git)
+2. Перейти в папку проекта
+3. Выполнить `flutter pub get`
+4. Запустить командой `flutter run -d chrome`
+
+## Что изучили
+
+- Основы Flutter
+
+- Дерево виджетов и его построение (MaterialApp → Scaffold → Container → Center → Text)
+
+- Использование Hot Reload (r) и Hot Restart (R) для быстрой разработки
