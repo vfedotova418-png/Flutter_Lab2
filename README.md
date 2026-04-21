@@ -32,7 +32,7 @@
 1. Клонировать репозиторий [Github](https://github.com/vfedotova418-png/Flutter_Lab2.git)
 2. Перейти в папку проекта
 3. Выполнить `flutter pub get`
-4. Запустить командой `flutter run -d chrome`
+4. Запустить командой `flutter run -d edge`
 
 ## Что изучили
 
